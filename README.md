@@ -27,6 +27,7 @@
 | [提示词打砖块](https://github.com/comeonzhj/dsh-prompt-breaker) | `dsh-prompt-breaker` | 1.1.0 | Git 标签 | comeonzhj |
 | [GenUI 生成式界面](https://github.com/lhuans/dsh-genui) | `dsh-genui` | 0.3.1 / 0.3.2 / 0.3.3 | npm | lhuans |
 | [上下文 Context](https://github.com/bowenliang123/dsh-context) | `dsh-context` | 0.82.0 / 0.82.1 / 0.82.2 / 0.83.0 | npm | bowenliang123 |
+| [记忆飞轮 Flywheel](https://github.com/Lime634/dsh-flywheel) | `dsh-flywheel` | 0.5.1 | npm | Lime634 |
 
 版本列表按需精选，均为声明了 DSH 兼容范围（`engines.dsh`）的稳定版本；索引读取器会从中挑选与当前 DSH 兼容的最高版本作为推荐版本。
 

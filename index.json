@@ -6,7 +6,7 @@
   },
   "description": {
     "en": "A small, hand-curated index of DeepSeek Harness plugin bundles, hosted on GitHub Pages.",
-    "zh": "托管在 GitHub Pages 上的 DeepSeek Harness 插件索引，首期收录 4 个社区插件。"
+    "zh": "托管在 GitHub Pages 上的 DeepSeek Harness 插件索引，首期收录 5 个社区插件。"
   },
   "metadata": {
     "categories": {
@@ -330,6 +330,7 @@
         "en": "Local-first long-term memory for DSH: zero-model-call capture and recall over one SQLite file, hard injection budgets, separate Brief (handover) and Dataset (training) outputs.",
         "zh": "DSH 的本地长期记忆：单文件 SQLite，采集与召回零在线模型调用；硬预算注入；Brief（交接包）与 Dataset（训练集）双输出。391 项测试全绿。"
       },
+      "icon": "icons/flywheel.svg",
       "author": "Lime634",
       "homepage": "https://github.com/Lime634/dsh-flywheel",
       "repository": {
@@ -350,10 +351,13 @@
           "dataset"
         ]
       },
+      "dist-tags": {
+        "latest": "0.5.1"
+      },
       "versions": [
         {
           "version": "0.5.1",
-          "publishTimestamp": 1796080914,
+          "publishTimestamp": 1796081157,
           "source": {
             "type": "npm"
           },
